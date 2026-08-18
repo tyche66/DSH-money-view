@@ -27,9 +27,7 @@
 
 下面的截图展示了余额卡片在 Harness 左侧栏底部的目标位置。卡片位于工作区列表和设置入口之间，保持低干扰、可折叠，并与 Harness 的浅色侧栏视觉语言保持一致。
 
-<p align="center">
-  <img src="assets/harness-sidebar-reference.png" alt="DeepSeek Harness 左侧栏余额卡片位置参考" width="820">
-</p>
+
 
 > 当前仓库同时提供可直接加载的 React/CSS UI 实现。上图是界面位置参考图；实际运行时，卡片会显示查询到的 CNY/USD 余额、今日基准、剩余比例和最近查询时间。
 
