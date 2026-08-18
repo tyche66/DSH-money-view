@@ -25,13 +25,13 @@
 
 ## 界面预览
 
-下面的截图展示了余额卡片在 Harness 左侧栏底部的目标位置。卡片位于工作区列表和设置入口之间，保持低干扰、可折叠，并与 Harness 的浅色侧栏视觉语言保持一致。
+下面这张图不是手绘示意，而是由仓库中的 `assets/preview.html` 使用 HTML/CSS 代码渲染，再通过浏览器截取的完整产品效果图。它把余额卡片放回 Harness 的真实工作流上下文：左侧是工作区和会话列表，底部是 API 余额卡片，右侧是对话与工具调用区域。
 
 <p align="center">
-  <img src="assets/harness-sidebar-reference.png" alt="DeepSeek Harness 左侧栏余额卡片位置参考" width="820">
+  <img src="assets/dsh-money-view-preview.webp" alt="代码渲染的 DeepSeek Harness 余额卡片效果" width="900">
 </p>
 
-> 当前仓库同时提供可直接加载的 React/CSS UI 实现。上图是界面位置参考图；实际运行时，卡片会显示查询到的 CNY/USD 余额、今日基准、剩余比例和最近查询时间。
+> 预览中的 `¥6.66`、`¥10.00` 和 `66.6%` 是演示数据；布局、间距、进度条和卡片位置来自可复现的 HTML/CSS 渲染。你可以直接打开 [`assets/preview.html`](assets/preview.html) 查看或修改效果图源文件。
 
 ## 核心体验
 
