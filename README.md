@@ -9,13 +9,14 @@
   <a href="https://github.com/tyche66/DSH-money-view/blob/main/LICENSE"><img src="https://img.shields.io/github/license/tyche66/DSH-money-view?style=flat-square&color=2563eb" alt="License"></a>
   <a href="https://github.com/deepseek-ai/deepseek-harness"><img src="https://img.shields.io/badge/DeepSeek%20Harness-plugin-111827?style=flat-square" alt="DeepSeek Harness plugin"></a>
   <a href="https://github.com/tyche66/DSH-money-view/issues"><img src="https://img.shields.io/github/issues/tyche66/DSH-money-view?style=flat-square&color=22c55e" alt="GitHub issues"></a>
+  <a href="https://github.com/tyche66/DSH-money-view/releases/tag/v0.1.0"><img src="https://img.shields.io/github/v/release/tyche66/DSH-money-view?display_name=tag&style=flat-square&color=8b5cf6" alt="Latest release"></a>
 </p>
 
 <p align="center">
   <em>DeepSeek Harness 社区插件 · API 余额可视化 · TypeScript · React · Cordis</em>
 </p>
 
-> **一句话介绍：** DSH Money View 是一个面向 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 的社区插件，在左侧栏底部实时展示 DeepSeek API 余额，并用“当日首次查询余额”作为基准绘制剩余进度条。
+> **一句话介绍：** DSH Money View 是一个面向 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 的社区插件，在左侧栏底部实时展示 DeepSeek API 余额，并用“当日首次查询余额”作为基准绘制剩余进度条。当前社区预览版本为 [`v0.1.0`](https://github.com/tyche66/DSH-money-view/releases/tag/v0.1.0)，安装前请先查看 [安装指南](docs/installation.md)。
 
 ## 为什么需要它？
 
@@ -67,9 +68,11 @@ DeepSeek 官方余额接口公开了 `balance_infos` 及其中的 `currency`、`
 
 ## 安装方式
 
+> **第一次安装？** 请先阅读完整的 [安装指南](docs/installation.md)。下面的内容适合已经熟悉 Harness workspace 和 Cordis composition 的开发者。
+
 ### 方式一：作为 Harness workspace extension 使用
 
-将本仓库中的 `packages/extensions/deepseek-balance` 复制到 DeepSeek Harness 的 `packages/extensions/` 下，并在默认 Web bundle 的依赖与 Cordis composition 中加入以下包名：
+将本仓库中的 `packages/extensions/deepseek-balance` 复制到 DeepSeek Harness 的 `packages/extensions/` 下，并在默认 Web bundle 的依赖与 Cordis composition 中加入以下包名。完整命令和配置片段请查看 [docs/installation.md](docs/installation.md)：
 
 ```text
 @deepseek-ai/dsh-deepseek-balance
